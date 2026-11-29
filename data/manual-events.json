@@ -416,17 +416,6 @@
     "status": "Unverified"
   },
   {
-    "name": "Forced Induction Day – Cullompton",
-    "date": "2026-11-28",
-    "end_date": "2026-11-28",
-    "venue": "Re:Fuel",
-    "region": "",
-    "category": "Car show",
-    "organiser": "Carmeets UK",
-    "official_url": "https://carmeetsuk.com/event/forced-induction-day-cullompton/",
-    "status": "Unverified"
-  },
-  {
     "name": "Hot Rod Illuminations Run – Blackpool",
     "date": "2026-11-29",
     "end_date": "2026-11-29",
@@ -2723,6 +2712,72 @@
     "category": "Car show",
     "organiser": "Carmeets UK",
     "official_url": "https://carmeetsuk.com/event/2027-llandudno-promenade-show-wales/",
+    "status": "Unverified"
+  },
+  {
+    "name": "Classic Car, Bike and Tractor Meet – Delph",
+    "date": "2026-11-29",
+    "end_date": "2026-11-29",
+    "venue": "Penny’s Pantry",
+    "region": "",
+    "category": "Car show",
+    "organiser": "Carmeets UK",
+    "official_url": "https://carmeetsuk.com/event/classic-car-bike-and-tractor-meet-delph/",
+    "status": "Unverified"
+  },
+  {
+    "name": "Christmas Meet – Wokingham",
+    "date": "2026-12-13",
+    "end_date": "2026-12-13",
+    "venue": "Pinewood Bar & Cafe",
+    "region": "",
+    "category": "Car show",
+    "organiser": "Carmeets UK",
+    "official_url": "https://carmeetsuk.com/event/christmas-meet-wokingham/",
+    "status": "Unverified"
+  },
+  {
+    "name": "Lichfield Charity Christmas Tractor Run 2026! – Wall",
+    "date": "2026-12-20",
+    "end_date": "2026-12-20",
+    "venue": "Rymans Christmas Trees",
+    "region": "",
+    "category": "Car show",
+    "organiser": "Carmeets UK",
+    "official_url": "https://carmeetsuk.com/event/lichfield-charity-christmas-tractor-run-2026-wall/",
+    "status": "Unverified"
+  },
+  {
+    "name": "Stafford Charity Tractor Run – Stafford",
+    "date": "2026-12-20",
+    "end_date": "2026-12-20",
+    "venue": "Stafford",
+    "region": "",
+    "category": "Car show",
+    "organiser": "Carmeets UK",
+    "official_url": "https://carmeetsuk.com/event/stafford-charity-tractor-run-stafford/",
+    "status": "Unverified"
+  },
+  {
+    "name": "Derby MotorFeast 2027 – Derby",
+    "date": "2027-07-24",
+    "end_date": "2027-07-25",
+    "venue": "Elvaston Castle",
+    "region": "",
+    "category": "Car show",
+    "organiser": "Carmeets UK",
+    "official_url": "https://carmeetsuk.com/event/derby-motorfeast-2027-derby/",
+    "status": "Unverified"
+  },
+  {
+    "name": "Really Retro 2027 – Stafford",
+    "date": "2027-07-25",
+    "end_date": "2027-07-25",
+    "venue": "Penkridge Markets",
+    "region": "",
+    "category": "Car show",
+    "organiser": "Carmeets UK",
+    "official_url": "https://carmeetsuk.com/event/really-retro-2027-stafford/",
     "status": "Unverified"
   }
 ]
