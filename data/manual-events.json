@@ -472,17 +472,6 @@
   },
   {
     "name": "Car Meet – Lyndhurst",
-    "date": "2026-11-30",
-    "end_date": "2026-11-30",
-    "venue": "The Sir Walter Tyrrell",
-    "region": "",
-    "category": "Car show",
-    "organiser": "Carmeets UK",
-    "official_url": "https://carmeetsuk.com/event/car-meet-lyndhurst-6/",
-    "status": "Unverified"
-  },
-  {
-    "name": "Car Meet – Lyndhurst",
     "date": "2026-12-07",
     "end_date": "2026-12-07",
     "venue": "The Sir Walter Tyrrell",
@@ -1428,17 +1417,6 @@
     "status": "Unverified"
   },
   {
-    "name": "Millets Classic and Sports Car Breakfast Meet – Abingdon",
-    "date": "2026-12-01",
-    "end_date": "2026-12-01",
-    "venue": "Millets Farm",
-    "region": "",
-    "category": "Car show",
-    "organiser": "Carmeets UK",
-    "official_url": "https://carmeetsuk.com/event/millets-classic-and-sports-car-breakfast-meet-2/",
-    "status": "Unverified"
-  },
-  {
     "name": "Classic Car Club Sunday – Shrewley",
     "date": "2026-12-06",
     "end_date": "2026-12-06",
@@ -2066,28 +2044,6 @@
     "status": "Unverified"
   },
   {
-    "name": "TIPEC Scotland Meet – Cumbernauld",
-    "date": "2026-12-01",
-    "end_date": "2026-12-01",
-    "venue": "Dullatur Golf Club",
-    "region": "",
-    "category": "Car show",
-    "organiser": "Carmeets UK",
-    "official_url": "https://carmeetsuk.com/event/tipec-scotland-meet-cumbernauld/",
-    "status": "Unverified"
-  },
-  {
-    "name": "TIPEC North East Meet – Sunderland",
-    "date": "2026-12-01",
-    "end_date": "2026-12-01",
-    "venue": "The Nissan Sports & Leisure Complex",
-    "region": "",
-    "category": "Car show",
-    "organiser": "Carmeets UK",
-    "official_url": "https://carmeetsuk.com/event/tipec-north-east-meet-sunderland/",
-    "status": "Unverified"
-  },
-  {
     "name": "TIPEC South Yorkshire & North Notts Meet – Retford",
     "date": "2026-12-06",
     "end_date": "2026-12-06",
@@ -2691,5 +2647,16 @@
     "organiser": "Motorcycle Live",
     "official_url": "https://www.motorcyclelive.co.uk/",
     "status": "Listed by organiser"
+  },
+  {
+    "name": "The Old Fellas Reunion – Southend",
+    "date": "2027-03-20",
+    "end_date": "2027-03-21",
+    "venue": "Southend Seafront",
+    "region": "",
+    "category": "Car show",
+    "organiser": "Carmeets UK",
+    "official_url": "https://carmeetsuk.com/event/the-old-fellas-reunion-southend/",
+    "status": "Unverified"
   }
 ]
