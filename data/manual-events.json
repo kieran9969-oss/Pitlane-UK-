@@ -824,17 +824,6 @@
   },
   {
     "name": "Mid-Week Motor Meet – Leeds",
-    "date": "2026-12-09",
-    "end_date": "2026-12-09",
-    "venue": "The Motorist",
-    "region": "",
-    "category": "Car show",
-    "organiser": "Carmeets UK",
-    "official_url": "https://carmeetsuk.com/event/mid-week-motor-meet-leeds-7/",
-    "status": "Unverified"
-  },
-  {
-    "name": "Mid-Week Motor Meet – Leeds",
     "date": "2026-12-16",
     "end_date": "2026-12-16",
     "venue": "The Motorist",
@@ -2558,6 +2547,17 @@
     "category": "Car show",
     "organiser": "Carmeets UK",
     "official_url": "https://carmeetsuk.com/event/classic-car-show-bovingdon/",
+    "status": "Unverified"
+  },
+  {
+    "name": "Christmas Meet – Chatham",
+    "date": "2026-12-12",
+    "end_date": "2026-12-12",
+    "venue": "Fort Amherst",
+    "region": "",
+    "category": "Car show",
+    "organiser": "Carmeets UK",
+    "official_url": "https://carmeetsuk.com/event/christmas-meet-chatham/",
     "status": "Unverified"
   }
 ]
