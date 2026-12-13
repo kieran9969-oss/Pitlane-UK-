@@ -1329,17 +1329,6 @@
     "status": "Unverified"
   },
   {
-    "name": "Christmas Charity Convoy 2026 – Aldermaston",
-    "date": "2026-12-12",
-    "end_date": "2026-12-12",
-    "venue": "Youngs Industrial Estate",
-    "region": "",
-    "category": "Car show",
-    "organiser": "Carmeets UK",
-    "official_url": "https://carmeetsuk.com/event/christmas-charity-convoy-2026-aldermaston/",
-    "status": "Unverified"
-  },
-  {
     "name": "Monthly Breakfast Meet – Bradwell Marina",
     "date": "2026-12-27",
     "end_date": "2026-12-27",
@@ -2165,28 +2154,6 @@
     "status": "Unverified"
   },
   {
-    "name": "West Country Minis Christmas Party – Bath",
-    "date": "2026-12-12",
-    "end_date": "2026-12-12",
-    "venue": "Beacon Hall",
-    "region": "",
-    "category": "Car show",
-    "organiser": "Carmeets UK",
-    "official_url": "https://carmeetsuk.com/event/west-country-minis-christmas-party-bath/",
-    "status": "Unverified"
-  },
-  {
-    "name": "Cars for Christmas – Charity Car Show",
-    "date": "2026-12-12",
-    "end_date": "2026-12-12",
-    "venue": "Proflex.detailing",
-    "region": "",
-    "category": "Car show",
-    "organiser": "Carmeets UK",
-    "official_url": "https://carmeetsuk.com/event/cars-for-christmas-charity-car-show/",
-    "status": "Unverified"
-  },
-  {
     "name": "Christmas Car Meet! – Huntingdon",
     "date": "2026-12-13",
     "end_date": "2026-12-13",
@@ -2363,17 +2330,6 @@
     "status": "Unverified"
   },
   {
-    "name": "Christmas, Cars & Coffee – Leamington Spa",
-    "date": "2026-12-12",
-    "end_date": "2026-12-12",
-    "venue": "Gas Guzzlers Garage UK",
-    "region": "",
-    "category": "Car show",
-    "organiser": "Carmeets UK",
-    "official_url": "https://carmeetsuk.com/event/christmas-cars-coffee-leamington-spa/",
-    "status": "Unverified"
-  },
-  {
     "name": "Extremebhp Car And Family Festival 2027 – Southport",
     "date": "2027-07-25",
     "end_date": "2027-07-25",
@@ -2484,17 +2440,6 @@
     "status": "Unverified"
   },
   {
-    "name": "Car and Bike Christmas Show – Eastbourne",
-    "date": "2026-12-12",
-    "end_date": "2026-12-12",
-    "venue": "Sovereign Harbour South",
-    "region": "",
-    "category": "Car show",
-    "organiser": "Carmeets UK",
-    "official_url": "https://carmeetsuk.com/event/car-and-bike-christmas-show-eastbourne/",
-    "status": "Unverified"
-  },
-  {
     "name": "Christmas Car Meet – Mansfield",
     "date": "2026-12-13",
     "end_date": "2026-12-13",
@@ -2550,14 +2495,25 @@
     "status": "Unverified"
   },
   {
-    "name": "Christmas Meet – Chatham",
-    "date": "2026-12-12",
-    "end_date": "2026-12-12",
-    "venue": "Fort Amherst",
+    "name": "European Mustang Event – Hattingen, Germany",
+    "date": "2027-05-15",
+    "end_date": "2027-05-16",
+    "venue": "LWL Industrial Museum Henrichshütte Hattingen",
     "region": "",
     "category": "Car show",
     "organiser": "Carmeets UK",
-    "official_url": "https://carmeetsuk.com/event/christmas-meet-chatham/",
+    "official_url": "https://carmeetsuk.com/event/european-mustang-event-hattingen-germany/",
+    "status": "Unverified"
+  },
+  {
+    "name": "Vauxhall and Opel North European Meet – Oslo, Norway",
+    "date": "2027-08-27",
+    "end_date": "2027-08-29",
+    "venue": "Gardermoen Raceway",
+    "region": "",
+    "category": "Car show",
+    "organiser": "Carmeets UK",
+    "official_url": "https://carmeetsuk.com/event/vauxhall-and-opel-north-european-meet-oslo-norway/",
     "status": "Unverified"
   }
 ]
