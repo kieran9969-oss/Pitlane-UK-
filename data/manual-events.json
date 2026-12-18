@@ -2416,5 +2416,27 @@
     "organiser": "Carmeets UK",
     "official_url": "https://carmeetsuk.com/event/vauxhall-and-opel-north-european-meet-oslo-norway/",
     "status": "Unverified"
+  },
+  {
+    "name": "Manhood Classic Car Meet – Sidlesham",
+    "date": "2026-12-20",
+    "end_date": "2026-12-20",
+    "venue": "Sidlesham Memorial Recreation Ground",
+    "region": "",
+    "category": "Car show",
+    "organiser": "Carmeets UK",
+    "official_url": "https://carmeetsuk.com/event/manhood-classic-car-meet-sidlesham/",
+    "status": "Unverified"
+  },
+  {
+    "name": "Brooklands to Barcelona 2027 – Brooklands",
+    "date": "2027-06-24",
+    "end_date": "2027-06-29",
+    "venue": "Brooklands Museum",
+    "region": "",
+    "category": "Car show",
+    "organiser": "Carmeets UK",
+    "official_url": "https://carmeetsuk.com/event/brooklands-to-barcelona-2027-brooklands-2/",
+    "status": "Unverified"
   }
 ]
