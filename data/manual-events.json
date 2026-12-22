@@ -427,17 +427,6 @@
     "status": "Unverified"
   },
   {
-    "name": "Car Meet – Lyndhurst",
-    "date": "2026-12-21",
-    "end_date": "2026-12-21",
-    "venue": "The Sir Walter Tyrrell",
-    "region": "",
-    "category": "Car show",
-    "organiser": "Carmeets UK",
-    "official_url": "https://carmeetsuk.com/event/car-meet-lyndhurst-9/",
-    "status": "Unverified"
-  },
-  {
     "name": "Port Solent Car Meet – Portsmouth",
     "date": "2026-12-26",
     "end_date": "2026-12-26",
@@ -2349,6 +2338,28 @@
     "category": "Car show",
     "organiser": "Carmeets UK",
     "official_url": "https://carmeetsuk.com/event/brooklands-to-barcelona-2027-brooklands-2/",
+    "status": "Unverified"
+  },
+  {
+    "name": "Boxing Day Breakfast – Ellon",
+    "date": "2026-12-26",
+    "end_date": "2026-12-26",
+    "venue": "The Drive at Haddo",
+    "region": "",
+    "category": "Car show",
+    "organiser": "Carmeets UK",
+    "official_url": "https://carmeetsuk.com/event/boxing-day-breakfast-ellon/",
+    "status": "Unverified"
+  },
+  {
+    "name": "Offset Show 2027 – Cornwall",
+    "date": "2027-04-24",
+    "end_date": "2027-04-25",
+    "venue": "Royal Cornwall Events Centre",
+    "region": "",
+    "category": "Car show",
+    "organiser": "Carmeets UK",
+    "official_url": "https://carmeetsuk.com/event/offset-show-2027-cornwall/",
     "status": "Unverified"
   }
 ]
