@@ -2361,5 +2361,38 @@
     "organiser": "Carmeets UK",
     "official_url": "https://carmeetsuk.com/event/offset-show-2027-cornwall/",
     "status": "Unverified"
+  },
+  {
+    "name": "Donington Historic Festival – Derby",
+    "date": "2027-04-30",
+    "end_date": "2027-05-02",
+    "venue": "Donington Park",
+    "region": "",
+    "category": "Car show",
+    "organiser": "Carmeets UK",
+    "official_url": "https://carmeetsuk.com/event/donington-historic-festival-derby/",
+    "status": "Unverified"
+  },
+  {
+    "name": "Classic and Modified Motoring Festival – Kingsnorth",
+    "date": "2027-06-20",
+    "end_date": "2027-06-20",
+    "venue": "Kingsnorth Playing Fields",
+    "region": "",
+    "category": "Car show",
+    "organiser": "Carmeets UK",
+    "official_url": "https://carmeetsuk.com/event/classic-and-modified-motoring-festival-kingsnorth/",
+    "status": "Unverified"
+  },
+  {
+    "name": "The Wheels Up North Weekender – Milnthorpe",
+    "date": "2027-07-10",
+    "end_date": "2027-07-11",
+    "venue": "Westmorland County Showground",
+    "region": "",
+    "category": "Car show",
+    "organiser": "Carmeets UK",
+    "official_url": "https://carmeetsuk.com/event/the-wheels-up-north-weekender-milnthorpe/",
+    "status": "Unverified"
   }
 ]
